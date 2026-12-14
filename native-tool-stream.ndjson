@@ -1,0 +1,2 @@
+{"model":"qwen3.5:9b-nod","created_at":"2026-11-19T16:25:04.3994497Z","message":{"role":"assistant","content":"","tool_calls":[{"id":"call_yr96k17i","function":{"index":0,"name":"lookup_order","arguments":{"order_id":"MA-1042"}}}]},"done":false}
+{"model":"qwen3.5:9b-nod","created_at":"2026-11-19T16:25:04.6708258Z","message":{"role":"assistant","content":""},"done":true,"done_reason":"stop","total_duration":32950492400,"load_duration":14024964900,"prompt_eval_count":307,"prompt_eval_cached_count":0,"prompt_eval_duration":10305286000,"eval_count":33,"eval_duration":8605034000}

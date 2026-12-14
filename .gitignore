@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration and credentials
+*.pem
+*.key
+credentials/
+secrets/
+
+# Backups and recovery copies
+*.backup-*
+*.bak
+*.bak-*
+*.old
+*.old-*
+
+# Temporary files and working candidates
+*.tmp
+*.tmp-*
+*.temp
+*.temp-*
+*.candidate
+*.candidate-*
+*.preview
+*.preview-*
+*.R06-stage-*
+*.closure-candidate.md
+
+# Logs
+*.log
+npm-debug.log*
+
+# Generated output
+coverage/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local recovery checkpoints
+backups/
+
+# Temporary stream-test artifacts
+/stream-test-output.txt
+/stream-test.json

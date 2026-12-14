@@ -1,0 +1,14 @@
+{
+  "name": "m-automations-model-control",
+  "version": "0.1.0",
+  "description": "Local LLM Proxy and Performance Management by M-Automations",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs"
+}
